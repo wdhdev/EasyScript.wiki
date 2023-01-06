@@ -1,1 +1,2 @@
-Welcome to the EasyScript wiki!
+## Modules
+For information on modules click [here](../Modules).
