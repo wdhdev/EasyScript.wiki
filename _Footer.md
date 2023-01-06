@@ -1,1 +1,1 @@
-Maintained by the [Easy Script Team](https://github.com/orgs/EasyScriptJS/people).
+Easy Script is maintained by the [Easy Script Team](https://github.com/orgs/EasyScriptJS/people) and all the [Contributors](https://github.com/EasyScriptJS/EasyScript/graphs/contributors).
