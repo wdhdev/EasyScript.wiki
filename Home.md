@@ -1,5 +1,2 @@
-# Easy Script
-Welcome to the Easy Script wiki.
-
-## Modules
+# Modules
 For information on modules click [here](Modules).
