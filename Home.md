@@ -1,2 +1,2 @@
 # Modules
-For information on modules click [here](Modules).
+For information on modules, click [here](Modules).
