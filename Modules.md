@@ -1,5 +1,3 @@
-# Modules
-
 ## flip
 The flip module is a module which flips a coin and returns `heads` or `tails`.
 
@@ -21,7 +19,7 @@ The log module lets you use a shortened version of `console.log` in Node.js. It 
 
 ### Examples
 
-#### Text
+**Text**
 
 ```js
 // Import module
@@ -31,7 +29,7 @@ const { log } = require("easyscriptjs");
 log("Hello World");
 ```
 
-#### Variable
+**Variable**
 
 ```js
 // Import module
@@ -49,7 +47,7 @@ The print module allows you to use `console.log` as if it was Python. It also su
 
 ### Examples
 
-#### Text
+**Text**
 
 ```js
 // Import module
@@ -59,7 +57,7 @@ const { print } = require("easyscriptjs");
 print("Hello World");
 ```
 
-#### Variable
+**Variable**
 
 ```js
 // Import module
@@ -77,7 +75,7 @@ The random module allows you to generate a random number. By default the highest
 
 ### Examples
 
-#### Without Input
+**Without Input**
 
 ```js
 // Import module
@@ -90,7 +88,7 @@ const result = random();
 console.log(result);
 ```
 
-#### With Input
+**With Input**
 
 ```js
 // Import module
