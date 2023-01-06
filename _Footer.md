@@ -1,0 +1,1 @@
+Maintained by the [Easy Script Team](https://github.com/orgs/EasyScriptJS/people).
