@@ -1,7 +1,7 @@
 ## Flip
 The flip module is a module which flips a coin and returns `heads` or `tails`.
 
-### Example
+**Example**:
 
 ```js
 // Import module
@@ -17,7 +17,7 @@ console.log(result);
 ## Log
 The log module lets you use a shortened version of `console.log` in Node.js. It also supports variables as well.
 
-### Examples
+**Examples**:
 
 **Text**
 
@@ -45,7 +45,7 @@ log(text);
 ## Print
 The print module allows you to use `console.log` as if it was Python. It also supports variables as well.
 
-### Examples
+**Examples**:
 
 **Text**
 
@@ -73,7 +73,7 @@ print(text);
 ## Random
 The random module allows you to generate a random number. By default the highest number is `100`, but you can change that by specifying a number in the function. The highest number supported is `2,147,483,647` as that is the 32-bit integer limit.
 
-### Examples
+**Examples**:
 
 **Without Input**
 
