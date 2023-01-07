@@ -118,7 +118,7 @@ The boolToNum submodule converts a boolean into a number.
 
 **true**:
 
-```
+```js
 // Import util
 const { util } = require("easyscriptjs");
 
@@ -132,7 +132,7 @@ console.log(result);
 
 **false**:
 
-```
+```js
 // Import util
 const { util } = require("easyscriptjs");
 
