@@ -108,6 +108,11 @@ console.log(result);
 // 26
 ```
 
+<!--
+## Util
+The util module has multiple sub-modules which do and output various things.
+-->
+
 ## UUID
 The UUID module allows you to generate an ID using the format: `xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx`.
 
