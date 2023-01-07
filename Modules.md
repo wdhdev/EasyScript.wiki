@@ -12,6 +12,7 @@ const result = flip();
 
 // Log result to console
 console.log(result);
+// tails
 ```
 
 ## Log
@@ -19,7 +20,7 @@ The log module lets you use a shortened version of `console.log` in Node.js. It 
 
 **Examples**:
 
-**Text**
+**Text**:
 
 ```js
 // Import module
@@ -27,9 +28,10 @@ const { log } = require("easyscriptjs");
 
 // Logs text to console
 log("Hello World");
+// Hello World
 ```
 
-**Variable**
+**Variable**:
 
 ```js
 // Import module
@@ -40,6 +42,7 @@ const text = "Hello World";
 
 // Logs the "text" variable to console
 log(text);
+// Hello World
 ```
 
 ## Print
@@ -47,7 +50,7 @@ The print module allows you to use `console.log` as if it was Python. It also su
 
 **Examples**:
 
-**Text**
+**Text**:
 
 ```js
 // Import module
@@ -55,9 +58,10 @@ const { print } = require("easyscriptjs");
 
 // Logs the text to console
 print("Hello World");
+// Hello World
 ```
 
-**Variable**
+**Variable**:
 
 ```js
 // Import module
@@ -68,6 +72,7 @@ const text = "Hello World";
 
 // Logs the "text" variable to console
 print(text);
+// Hello World
 ```
 
 ## Random
@@ -75,7 +80,7 @@ The random module allows you to generate a random number. By default the highest
 
 **Examples**:
 
-**Without Input**
+**Without Input**:
 
 ```js
 // Import module
@@ -86,9 +91,10 @@ const result = random();
 
 // Generates a random number from 1 to 100 (the default)
 console.log(result);
+// 73
 ```
 
-**With Input**
+**With Input**:
 
 ```js
 // Import module
@@ -99,4 +105,22 @@ const result = random(30);
 
 // Logs the result to console
 console.log(result);
+// 26
+```
+
+## UUID
+The UUID module allows you to generate an ID like `xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx`.
+
+**Example**:
+
+```js
+// Import module
+const { uuid } = require("easyscriptjs");
+
+// Generate ID
+const result = uuid();
+
+// Log result to console
+console.log(result);
+// a807a029-ff82-4fb1-b353-c1d91266dfce
 ```
