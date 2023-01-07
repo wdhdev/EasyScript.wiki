@@ -108,10 +108,41 @@ console.log(result);
 // 26
 ```
 
-<!--
 ## Util
 The util module has multiple sub-modules which do and output various things.
--->
+
+### boolToNum
+The boolToNum submodule converts a boolean into a number.
+
+**Examples**:
+
+**true**:
+
+```
+// Import util
+const { util } = require("easyscriptjs");
+
+// Convert true to number
+const result = util.boolToNum(true);
+
+// Log result to console
+console.log(result);
+// 1
+```
+
+**false**:
+
+```
+// Import util
+const { util } = require("easyscriptjs");
+
+// Convert false to number
+const result = util.boolToNum(false);
+
+// Log result to console
+console.log(result);
+// 0
+```
 
 ## UUID
 The UUID module allows you to generate an ID using the format: `xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx`.
