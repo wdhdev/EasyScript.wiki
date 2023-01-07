@@ -91,7 +91,7 @@ const result = random();
 
 // Generates a random number from 1 to 100 (the default)
 console.log(result);
-// 73
+// 48
 ```
 
 **With Input**:
@@ -109,7 +109,7 @@ console.log(result);
 ```
 
 ## UUID
-The UUID module allows you to generate an ID like `xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx`.
+The UUID module allows you to generate an ID using the format: `xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx`.
 
 **Example**:
 
