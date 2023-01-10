@@ -25,4 +25,5 @@ Now that you have installed and imported any modules you would like to use, you 
 const { print } = require("easyscriptjs");
 
 print("Hello World");
+// Hello World
 ```
