@@ -210,6 +210,23 @@ console.log(result);
 // true
 ```
 
+### numToStr
+The numToStr submodule converts a number into a string.
+
+**Example**:
+
+```js
+// Import util
+const { util } = require("easyscriptjs");
+
+// Convert 10 number to a string
+const result = util.numToStr(10);
+
+// Log result to console
+console.log(result);
+// '10'
+```
+
 ### strToBool
 The strToBool submodule converts a string into a boolean.
 
@@ -241,6 +258,23 @@ const result = util.strToBool("false");
 // Log result to console
 console.log(result);
 // false
+```
+
+### strToNum
+The strToNum submodule converts a string into a number.
+
+**Example**:
+
+```js
+// Import util
+const { util } = require("easyscriptjs");
+
+// Convert "10" string to a number
+const result = util.numToStr("10");
+
+// Log result to console
+console.log(result);
+// 10
 ```
 
 ## Util
