@@ -45,6 +45,24 @@ log(text);
 // Hello World
 ```
 
+## ID
+The id module generates a random id with the specified length.
+  - Max length: `64`
+
+**Example**:
+
+```js
+// Import module
+const { id } = require("easyscriptjs");
+
+// Generate an id with a length of 24
+const newId = id(24);
+
+// Logs id to console
+console.log(newId);
+// 4uqv9ahgcafo8gnw415surtz
+```
+
 ## Print
 The print module allows you to use `console.log` as if it was Python. It also supports variables as well.
 
