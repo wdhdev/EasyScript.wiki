@@ -16,11 +16,9 @@ console.log(result);
 ```
 
 ## Log
-The log module lets you use a shortened version of `console.log` in Node.js. It also supports variables as well.
+The log module lets you use a shortened version of `console.log` in Node.js. It also variables as well.
 
-**Examples**:
-
-Text:
+**Example**:
 
 ```js
 // Import module
@@ -28,20 +26,6 @@ const { log } = require("easyscriptjs");
 
 // Logs text to console
 log("Hello World");
-// Hello World
-```
-
-Variable:
-
-```js
-// Import module
-const { log } = require("easyscriptjs");
-
-// Text to be logged
-const text = "Hello World";
-
-// Logs the "text" variable to console
-log(text);
 // Hello World
 ```
 
@@ -64,11 +48,9 @@ console.log(newId);
 ```
 
 ## Print
-The print module allows you to use `console.log` as if it was Python. It also supports variables as well.
+The print module allows you to use `console.log` as if it was Python. It supports variables as well.
 
-**Examples**:
-
-Text:
+**Example**:
 
 ```js
 // Import module
@@ -76,20 +58,6 @@ const { print } = require("easyscriptjs");
 
 // Logs the text to console
 print("Hello World");
-// Hello World
-```
-
-Variable:
-
-```js
-// Import module
-const { print } = require("easyscriptjs");
-
-// Text to be logged
-const text = "Hello World";
-
-// Logs the "text" variable to console
-print(text);
 // Hello World
 ```
 
@@ -250,7 +218,7 @@ The strToBool submodule converts a string into a boolean.
 
 **Examples**:
 
-true:
+"true":
 
 ```js
 // Import util
@@ -264,7 +232,7 @@ console.log(result);
 // true
 ```
 
-false:
+"false":
 
 ```js
 // Import util
