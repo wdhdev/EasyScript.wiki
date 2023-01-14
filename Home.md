@@ -1,5 +1,2 @@
-# Modules
-For information on modules, click [here](Modules).
-
-# Usage
-For information on how to use Easy Script, click [here](Usage).
+# Welcome
+All information about Easy Script is available on the [docs](https://docs.easyscript.dev).
